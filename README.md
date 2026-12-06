@@ -32,6 +32,8 @@ Veilo 4.0 rebuilds the settings app in Material You with the violet palette of t
 - Faster open, fewer janky frames and no duplicated preview work
 - Every module switch, slider, preset and stored default preserved
 
+Fixes carried into 4.0.0: card-sized Privacy Display (#20), aligned notification stacks and constant card edges (#28, #30), the landscape touch area (#30), the volume-blur fallback (#31) and One UI 8 compatibility paths (#17, device verification pending). See the [changelog](CHANGELOG.md) for details.
+
 [Read the full release notes](https://github.com/AurelioMo/veilo/releases/tag/v4.0.0)
 
 ## Screenshots
