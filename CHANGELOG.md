@@ -30,6 +30,6 @@ All notable changes to Veilo are documented here. Release tags follow the versio
 ### Notes
 
 - Every module switch, slider, preset and stored default is preserved.
-- All fixes shipped in 3.1.1 and 3.1.2 are included.
+- Signed with Veilo's current key (`CN=Veilo`); the signing lineage keeps updates working from earlier installations.
 - APK: `Veilo-4.0.0.apk`
-- SHA-256: `4995fd7b113c38b88d0218355ec8390fe0a8e0b00b9590d4d43f60fd61b59f81`
+- SHA-256: `8cb3155e76d559390634b4d54d72024af4225266e5619a8caf5d9d02c1628811`
