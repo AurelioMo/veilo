@@ -31,6 +31,6 @@ All notable changes to Veilo are documented here. Release tags follow the versio
 
 - Every module switch, slider, preset and stored default is preserved.
 - Signed with Veilo's current key (`CN=Veilo`); the signing lineage keeps updates working from earlier installations.
-- 3.1.2 and earlier: the old in-app updater offers **3.9.9** from the legacy channel. It installs over the app, keeps settings and then offers **4.0.0**. Installing the 4.0.0 APK directly over 3.x also works.
+- 3.1.2 and earlier 3.x builds: the old in-app updater offers **3.9.9** from the legacy channel. It installs over the app, keeps settings and then offers **4.0.0**. Installing the 4.0.0 APK directly over 3.x also works.
 - APK: `Veilo-4.0.0.apk` (build 403)
 - SHA-256: `f4be496153963a253844ba464c25c99171c199aa7589ee342239f9dae959d02a`
