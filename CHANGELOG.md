@@ -2,7 +2,7 @@
 
 All notable changes to Veilo are documented here. Release tags follow the version names.
 
-## 4.0.0 — 2026-12-06
+## 4.0.0 · Violeta — 2026-12-06
 
 ### Added
 
@@ -31,5 +31,5 @@ All notable changes to Veilo are documented here. Release tags follow the versio
 
 - Every module switch, slider, preset and stored default is preserved.
 - Signed with Veilo's current key (`CN=Veilo`); the signing lineage keeps updates working from earlier installations.
-- APK: `Veilo-4.0.0.apk`
-- SHA-256: `8cb3155e76d559390634b4d54d72024af4225266e5619a8caf5d9d02c1628811`
+- APK: `Veilo-4.0.0.apk` (build 403)
+- SHA-256: `f4be496153963a253844ba464c25c99171c199aa7589ee342239f9dae959d02a`
