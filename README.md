@@ -22,7 +22,7 @@ spring motion — from the control centre and notifications to the volume panel,
 widgets and folders. It runs as an LSPosed module — nothing on the system partition is
 changed, and turning the module off brings stock One UI straight back.
 
-## New in 4.0.0 · Veilo
+## New in 4.0.0 · Violeta
 
 Veilo 4.0 rebuilds the settings app in Material You with the violet palette of the app icon:
 
