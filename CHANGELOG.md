@@ -2,6 +2,31 @@
 
 All notable changes to Veilo are documented here. Release tags follow the version names.
 
+## 4.0.1 · Violeta — 2026-12-06
+
+### Fixed
+
+- Dynamic Island no longer hides permanently when the Privacy Display switches are enabled. It now uses `pd_activate_status` to step aside only while Privacy Display is actually shielding a notification, and falls back to the switches when that state is unreadable (#33).
+- The closed small-folder icon now uses the same ink-family glass as the open folder and stays translucent in Simples instead of turning paper-white and opaque.
+- Dynamic Island received the safe upstream 0.1.17 pieces: glyph, OA and torch sources, landscape support, blocked-key handling, the torch note and the DND blocked keys.
+
+### Compatibility
+
+- Tested on Galaxy S23 (SM-S911B), One UI 9 / Android 17. The One UI 9.5 beta 2 Privacy Display state is covered by the new policy; confirmation from beta testers is welcome.
+- One UI 8 / Android 16: the still-picture shade-blur fallback and compatibility hooks remain unchanged (#17).
+
+### Known limitations
+
+- Foldable dual-screen layout is still not implemented (#32).
+- The "Living clock" option remains a placeholder (#29).
+
+### Notes
+
+- Every module switch, slider, preset and stored default is preserved.
+- Signed with Veilo's current key (`CN=Veilo`); the signing lineage keeps updates working from earlier installations.
+- APK: `Veilo-4.0.1.apk` (build 409)
+- SHA-256: `9200921e51732feed863d4a32c4843ee93248095a478323dcf9acde1b22e508e`
+
 ## 4.0.0 · Violeta — 2026-12-06
 
 ### Added

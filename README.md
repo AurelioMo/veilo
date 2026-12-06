@@ -22,6 +22,16 @@ spring motion — from the control centre and notifications to the volume panel,
 widgets and folders. It runs as an LSPosed module — nothing on the system partition is
 changed, and turning the module off brings stock One UI straight back.
 
+## New in 4.0.1 · Violeta
+
+A patch for One UI 9.5 and the home screen:
+
+- Dynamic Island stays visible while Privacy Display is only armed; it steps aside only while Privacy Display is actively shielding a notification (#33).
+- The closed small-folder icon now follows the selected glass style, including Simples, instead of turning paper-white.
+- Dynamic Island carries the safe fixes from upstream 0.1.17: glyph, OA and torch sources, landscape, blocked keys and the torch note.
+
+[Read the 4.0.1 release notes](https://github.com/AurelioMo/veilo/releases/tag/v4.0.1)
+
 ## New in 4.0.0 · Violeta
 
 Veilo 4.0 rebuilds the settings app in Material You with the violet palette of the app icon:
