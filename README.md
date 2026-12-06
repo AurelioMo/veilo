@@ -199,9 +199,11 @@ Another module is still active. Disable the other module that replaces the same 
 <details>
 <summary><b>Reporting a bug</b></summary>
 
-Open an issue with the Veilo version, your device, One UI and LSPosed versions, and a
-short log: `adb logcat | grep -E "LSPosed"`. Please don't post
-screenshots with personal notifications, accounts or serial numbers.
+Open Veilo → **System** → **Full report**, then tap **Share as file**. The report is
+saved in Downloads and includes the Veilo version, device, One UI and LSPosed details
+plus the latest System UI snapshot; it has no notification or message text. Attach the
+file to the issue. Please don't post screenshots with personal notifications, accounts
+or serial numbers.
 </details>
 
 ## Thanks
