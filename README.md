@@ -54,7 +54,7 @@ Veilo 4.0 rebuilds the settings app in Material You with the violet palette of t
 
 ## Material You settings app
 
-Veilo’s app opens on a Material You dashboard in the violet palette of the app icon: a tinted status card, a two-by-two grid of feature tiles, quick switches and a coffee card, all on Material 3 surfaces. A floating rounded navigation bar moves between Home, Centre, Volume, Island and System, while settings use native Material cards, switches, segmented buttons, sliders and dialogs. The Centre tab includes a live control-centre preview, and every module feature, Dynamic Island control, stored preference and default is retained. See the [build and install guide](docs/build.md).
+Veilo’s app opens on a Material You dashboard in the violet palette of the app icon: a tinted status card, a two-by-two grid of feature tiles, quick switches and a coffee card, all on Material 3 surfaces. A floating rounded navigation bar moves between Home, Centre, Volume, Island and System, while settings use native Material cards, switches, segmented buttons, sliders and dialogs. The Centre tab includes a live control-centre preview, and every module feature, Dynamic Island control, stored preference and default is retained. Install the latest build from the [releases page](https://github.com/AurelioMo/veilo/releases/latest).
 
 ## Support Veilo
 
