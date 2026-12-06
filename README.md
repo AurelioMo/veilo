@@ -162,6 +162,14 @@ only installed after the SHA-256, the package name and the signing key all match
 root the update installs silently; without it, Android's installer asks for confirmation.
 Restart SystemUI afterwards to load the new module code.
 
+If you are on **3.1.2 or earlier**, the old updater checks the legacy channel and offers
+**Veilo 3.9.9** first. Install it — it goes over the existing app and keeps your settings —
+then open Veilo and accept the **4.0.0** update. You can also install the 4.0.0 APK from
+the latest release directly over the old version.
+
+If you already installed 4.0.0 build 402, you are on 4.0.0 already; build 403 is the same
+code with the **Violeta** name and does not need a separate update.
+
 ## FAQ
 
 <details>
