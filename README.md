@@ -1,40 +1,66 @@
 <div align="center">
 
-<img src="docs/branding/logo.png" width="128" alt="Glass UI">
+<img src="docs/branding/logo.png" width="128" alt="Veilo">
 
-# Glass UI
+# Veilo
 
-**A complete glass interface for Samsung One UI 9.**<br>
-Control centre, notifications and volume panel — one look, one palette, one app.
+**A new Material You control app for a custom One UI experience.**<br>
+A custom One UI module, controlled through a freshly composed Material You app.
 
-[![Download](https://img.shields.io/github/v/release/AurelioMo/glass-ui?label=Download&color=7c3aed&style=for-the-badge&logo=github&cacheSeconds=300)](https://github.com/AurelioMo/glass-ui/releases/latest)
+[![Download](https://img.shields.io/github/v/release/AurelioMo/veilo?label=Download&color=7c3aed&style=for-the-badge&logo=github&cacheSeconds=300)](https://github.com/AurelioMo/veilo/releases/latest)
 [![LSPosed](https://img.shields.io/badge/LSPosed-module-2b2b33?style=for-the-badge)](https://github.com/LSPosed/LSPosed)
 [![One UI 9](https://img.shields.io/badge/One%20UI-9-1428a0?style=for-the-badge&logo=samsung&logoColor=white)](#requirements)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-veilo-ffdd00?style=for-the-badge&logo=buymeacoffee&logoColor=000000)](https://buymeacoffee.com/veilo)
 
 </div>
 
 <br>
 
-<img src="docs/banner-showcase.png" alt="Glass UI control centre, notifications and volume panel" width="100%">
-
-<br>
-
-Glass UI redraws the parts of One UI you touch all day with the same liquid glass:
+Veilo redraws the parts of One UI you touch all day with coordinated glass surfaces:
 clear surfaces that bend the wallpaper behind them, live blur, thin bright edges and
 spring motion — from the control centre and notifications to the volume panel, home-screen
 widgets and folders. It runs as an LSPosed module — nothing on the system partition is
 changed, and turning the module off brings stock One UI straight back.
 
-## New in 3.1.1 · Prisma Cristal
+## New in 4.0.0 · Veilo
 
-The 3.x family is called **Prisma**. In **Prisma Cristal**, notifications scroll softly past the header and the expanded Dynamic Island lights up under your finger.
+Veilo 4.0 rebuilds the settings app in Material You with the violet palette of the app icon:
 
-- Translucent notification cards in light mode and cleaner notification groups
-- Smoother control centre opening and tile expansion
-- Translucent folders and quick panel with non-Samsung live wallpapers
-- Faster first open of the volume panel
+- Floating rounded bottom navigation that leaves the page visible behind it
+- Fixed icon-violet palette in light and dark themes, no longer tied to the wallpaper
+- Live 360:228 control-centre preview that follows glass style, tint, edge shine and radius
+- Faster open, fewer janky frames and no duplicated preview work
+- Every module switch, slider, preset and stored default preserved
 
-[Read the full release notes](https://github.com/AurelioMo/glass-ui/releases/tag/v3.1.1)
+[Read the full release notes](https://github.com/AurelioMo/veilo/releases/tag/v4.0.0)
+
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/app-home.png" width="31%" alt="Veilo home in dark theme">
+  <img src="docs/screenshots/app-centre.png" width="31%" alt="Veilo control centre settings with the live preview">
+  <img src="docs/screenshots/app-volume.png" width="31%" alt="Veilo volume panel settings">
+</p>
+<p align="center">
+  <img src="docs/screenshots/app-island.png" width="31%" alt="Dynamic Island settings">
+  <img src="docs/screenshots/app-system.png" width="31%" alt="System settings and updates">
+  <img src="docs/screenshots/app-support.png" width="31%" alt="Support Veilo with a coffee">
+</p>
+<p align="center">
+  <img src="docs/screenshots/app-home-light.png" width="31%" alt="Veilo home in light theme">
+  <img src="docs/screenshots/app-centre-light.png" width="31%" alt="Control centre settings in light theme">
+</p>
+<p align="center"><em>Veilo 4.0.0. The violet palette adapts to light and dark themes.</em></p>
+
+## Material You settings app
+
+Veilo’s app opens on a Material You dashboard in the violet palette of the app icon: a tinted status card, a two-by-two grid of feature tiles, quick switches and a coffee card, all on Material 3 surfaces. A floating rounded navigation bar moves between Home, Centre, Volume, Island and System, while settings use native Material cards, switches, segmented buttons, sliders and dialogs. The Centre tab includes a live control-centre preview, and every module feature, Dynamic Island control, stored preference and default is retained. See the [build and install guide](docs/build.md).
+
+## Support Veilo
+
+Veilo is built in my free time. Support its development with a coffee — the same link lives in the app as the purple coffee card:
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Support%20Veilo-Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=000000)](https://buymeacoffee.com/veilo)
 
 ## Highlights
 
@@ -89,7 +115,7 @@ The 3.x family is called **Prisma**. In **Prisma Cristal**, notifications scroll
 
 ### Dynamic Island
 - An island around the camera for music, calls, timers, downloads and notifications, from **[Dynamic Island](https://github.com/sampple-korea/dynamicisland)**
-- All of its settings live in the Glass UI app, in the same look as the rest
+- All of its settings live in the Veilo app, in the same Material You look as the rest
 - Off by default — turn it on in the app
 
 </td>
@@ -98,13 +124,11 @@ The 3.x family is called **Prisma**. In **Prisma Cristal**, notifications scroll
 
 ## One app for everything
 
-<img src="docs/banner-app.png" alt="The Glass UI app" width="100%">
-
-Every option lives in the Glass UI app and applies live — glass style, tint, edge shine,
+Every option lives in the Veilo app and applies live — glass style, tint, edge shine,
 blur, tile rows, tile names, notification glass, home-screen widgets and folders, and every
-volume panel setting. The status
-card shows whether the module is running and restarts SystemUI for you. The pencil in the
-control centre is kept for what it does best: arranging your cards and tiles.
+volume panel setting. The app shows whether the module is running and lets you restart
+SystemUI. The pencil in the control centre is kept for what it does best: arranging
+your cards and tiles.
 
 ## Requirements
 
@@ -119,10 +143,10 @@ control centre is kept for what it does best: arranging your cards and tiles.
 
 ## Install
 
-1. Download `GlassUI-*.apk` from the **[latest release](https://github.com/AurelioMo/glass-ui/releases/latest)** and install it.
-2. In LSPosed, enable **Glass UI** for **System UI**, **System Framework** and **One UI Home**.
+1. Download `Veilo-*.apk` from the **[latest release](https://github.com/AurelioMo/veilo/releases/latest)** and install it.
+2. In LSPosed, enable **Veilo** for **System UI**, **System Framework** and **One UI Home**.
 3. Reboot once.
-4. Open Glass UI — the status card should read **Active in SystemUI**.
+4. Open Veilo — the status card should read **Active in SystemUI**.
 
 Pull down on the **left half** of the status bar for notifications and on the **right half**
 for the control centre — on the lock screen too. You can move the split in the app
@@ -130,7 +154,7 @@ for the control centre — on the lock screen too. You can move the split in the
 
 ## Updates
 
-Glass UI checks this repository for new releases whenever you open it, and you can check
+Veilo checks this repository for new releases whenever you open it, and you can check
 manually under **About → Updates**. Updates are downloaded straight from GitHub and are
 only installed after the SHA-256, the package name and the signing key all match. With
 root the update installs silently; without it, Android's installer asks for confirmation.
@@ -148,14 +172,14 @@ After updates, restarting SystemUI from the app is enough.
 <details>
 <summary><b>Widgets or folders are not glass</b></summary>
 
-Enable **One UI Home** in Glass UI's LSPosed scope, then switch **Glass widgets** or
+Enable **One UI Home** in Veilo's LSPosed scope, then switch **Glass widgets** or
 **Glass folders** off and on in the app — it restarts the home screen for you.
 </details>
 
 <details>
 <summary><b>The control centre disappeared</b></summary>
 
-Glass UI switches its control centre off after three SystemUI crashes caused by it and
+Veilo switches its control centre off after three SystemUI crashes caused by it and
 keeps the stock panel. Remove the cause (usually another module hooking the same panel),
 then re-enable it as root and restart SystemUI:
 
@@ -167,22 +191,21 @@ su -c rm /data/user_de/0/com.android.systemui/files/glassui_crashes
 <details>
 <summary><b>I see two volume panels or two control centres</b></summary>
 
-Another module is still active. Disable other module that
-replaces the same panel.
+Another module is still active. Disable the other module that replaces the same panel.
 </details>
 
 <details>
 <summary><b>Reporting a bug</b></summary>
 
-Open an issue with the Glass UI version, your device, One UI and LSPosed versions, and a
+Open an issue with the Veilo version, your device, One UI and LSPosed versions, and a
 short log: `adb logcat | grep -E "LSPosed"`. Please don't post
 screenshots with personal notifications, accounts or serial numbers.
 </details>
 
 ## Thanks
 
-- **jfo5** (Discord) — bug hunting and testing. Many of the fixes in Glass UI came from their reports.
-- **[sampple-korea](https://github.com/sampple-korea)** — [Dynamic Island](https://github.com/sampple-korea/dynamicisland) (MIT License, © 2026 sampple-korea), included in Glass UI.
+- **jfo5** (Discord) — bug hunting and testing. Many of the fixes in Veilo came from their reports.
+- **[sampple-korea](https://github.com/sampple-korea)** — [Dynamic Island](https://github.com/sampple-korea/dynamicisland) (MIT License, © 2026 sampple-korea), included in Veilo.
 
 <br>
 

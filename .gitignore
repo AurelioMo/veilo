@@ -1,0 +1,10 @@
+
+# Build artifacts and signing material
+/build/
+/gradle-app/.gradle/
+/keystore/*.jks
+/keystore/*.pass
+
+# Local analysis and OS metadata
+/graphify-out/
+.DS_Store
