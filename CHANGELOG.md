@@ -2,6 +2,29 @@
 
 All notable changes to Veilo are documented here. Release tags follow the version names.
 
+## 4.0.4 · Violeta — 2026-12-07
+
+### Fixed
+
+- Dynamic Island no longer disappears after opening its settings: options the app sends are laid over the saved ones instead of replacing them (#35).
+- The landscape control centre's touch area shrinks with the panel, so the bottom row takes touches (#30).
+- The charging animation option loads again ("charging presentation API changed", a Veilo build problem) (#35).
+- A media-player hook that cannot exist on One UI 9 is no longer reported as failed (#35).
+- The left/right pull split no longer throws on builds without Samsung's QS-disabled flag (#32).
+- After clearing Veilo's data, the island switch shown in the app and the one System UI uses agree again.
+- The brief pop-up wait checks the island on System UI's main thread and waits once per notification.
+
+### Security
+
+- Removed a System UI debug receiver that let any app toggle Do Not Disturb and the ringer mode.
+- The app ignores control-centre state messages that do not come from System UI.
+
+### Notes
+
+- Includes every 4.0.2 and 4.0.3 change; every switch, slider, preset and stored default is preserved.
+- APK: `Veilo-4.0.4.apk` (build 421)
+- SHA-256: `4030e0eeca2eead24734b48c110484b6bb9d6262a504e96149f9f03a41a75c10`
+
 ## 4.0.3 · Violeta — 2026-12-07
 
 ### Added

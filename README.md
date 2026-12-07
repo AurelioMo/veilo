@@ -23,6 +23,19 @@ spring motion — from the control centre and notifications to the volume panel,
 widgets and folders. It runs as an LSPosed module — nothing on the system partition is
 changed, and turning the module off brings stock One UI straight back.
 
+## New in 4.0.4 · Violeta
+
+Everything fixed since 4.0.1, plus:
+
+- Dynamic Island no longer disappears after you open its settings (#35).
+- The landscape control centre takes touches on its whole bottom row (#30).
+- The charging animation option loads again on every phone (#35).
+- The left/right pull split no longer fails on foldables (#32).
+- Security: no other app can toggle Do Not Disturb or the ringer through Veilo, or change its saved look.
+- From 4.0.2/4.0.3: volume panel blur fallback (#34, #31), reliable island start (#33), no duplicate brief pop-up, Now Bar glass, Telegram community.
+
+[Read the 4.0.4 release notes](https://github.com/AurelioMo/veilo/releases/tag/v4.0.4)
+
 ## New in 4.0.3 · Violeta
 
 Everything fixed since 4.0.1, plus a Telegram community:
