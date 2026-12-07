@@ -2,6 +2,23 @@
 
 All notable changes to Veilo are documented here. Release tags follow the version names.
 
+## 4.0.3 · Violeta — 2026-12-07
+
+### Added
+
+- Telegram community link ([t.me/aureliodeveloper](https://t.me/aureliodeveloper)) on the home screen, next to Buy me a coffee, and in the System tab's about section.
+
+### Fixed
+
+- The app shows the "Violeta" release name for every 4.0.x build, not only 4.0.0.
+
+### Notes
+
+- No module changes since 4.0.2; every switch, slider, preset and stored default is preserved.
+- Signed with Veilo's current key (`CN=Veilo`); the signing lineage keeps updates working from earlier installations.
+- APK: `Veilo-4.0.3.apk` (build 414)
+- SHA-256: `2965af45a169133abf5179b5577a60f29dc68a7044bee4575dae9f8f8d8dbf9a`
+
 ## 4.0.2 · Violeta — 2026-12-07
 
 ### Added

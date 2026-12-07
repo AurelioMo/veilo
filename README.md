@@ -11,6 +11,7 @@ A custom One UI module, controlled through a freshly composed Material You app.
 [![LSPosed](https://img.shields.io/badge/LSPosed-module-2b2b33?style=for-the-badge)](https://github.com/LSPosed/LSPosed)
 [![One UI 9](https://img.shields.io/badge/One%20UI-9-1428a0?style=for-the-badge&logo=samsung&logoColor=white)](#requirements)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-veilo-ffdd00?style=for-the-badge&logo=buymeacoffee&logoColor=000000)](https://buymeacoffee.com/veilo)
+[![Telegram](https://img.shields.io/badge/Telegram-aureliodeveloper-26a5e4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/aureliodeveloper)
 
 </div>
 
@@ -21,6 +22,12 @@ clear surfaces that bend the wallpaper behind them, live blur, thin bright edges
 spring motion — from the control centre and notifications to the volume panel, home-screen
 widgets and folders. It runs as an LSPosed module — nothing on the system partition is
 changed, and turning the module off brings stock One UI straight back.
+
+## New in 4.0.3 · Violeta
+
+- Join the Veilo community on Telegram: news, test builds and bug reports at [t.me/aureliodeveloper](https://t.me/aureliodeveloper). The link is also in the app, next to Buy me a coffee.
+
+[Read the 4.0.3 release notes](https://github.com/AurelioMo/veilo/releases/tag/v4.0.3)
 
 ## New in 4.0.2 · Violeta
 
