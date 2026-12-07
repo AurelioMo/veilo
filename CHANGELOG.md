@@ -2,6 +2,27 @@
 
 All notable changes to Veilo are documented here. Release tags follow the version names.
 
+## 4.0.5 · Violeta — 2026-12-07
+
+### Fixed
+
+- The notification page's header moves up when Samsung starts the list higher (wide screens, One UI 9.5), so cards and the media player no longer cover the status icons.
+- No more `NoSuchFieldError: mFlingAnimator` on every shade swipe on One UI 9.5: the fling animator is found by its type.
+- The Dynamic Island survives a soft restart: the app copies the island's settings to LSPosed every time it connects, so LSPosed no longer keeps an old "off" copy.
+- The Wi-Fi list shows "Sign in to the network" for a network with a sign-in page, and a tap opens it.
+- With "Media cover colours" on, the album colour only tints the shade media player's frosted glass instead of covering it.
+- One UI banners over island cards on One UI 9.5: banners are taken from System UI's own banner manager subclass, and Samsung's brief Edge Lighting pop-up is found on builds where its internal name changed.
+
+### Thanks
+
+- **jiggymcballs** (Telegram) — testing on One UI 9.5 (Galaxy S26 Ultra).
+
+### Notes
+
+- Includes every 4.0.2, 4.0.3 and 4.0.4 change; every switch, slider, preset and stored default is preserved.
+- APK: `Veilo-4.0.5.apk` (build 425)
+- SHA-256: `2f29ae6b3962820cad8ca9a57ec107f68836e414e6559e82520b787368a3e408`
+
 ## 4.0.4 · Violeta — 2026-12-07
 
 ### Fixed

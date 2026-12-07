@@ -23,6 +23,20 @@ spring motion — from the control centre and notifications to the volume panel,
 widgets and folders. It runs as an LSPosed module — nothing on the system partition is
 changed, and turning the module off brings stock One UI straight back.
 
+## New in 4.0.5 · Violeta
+
+Everything fixed since 4.0.1, plus:
+
+- The notification page no longer covers its status icons on wide screens and One UI 9.5.
+- No more shade errors on every swipe on One UI 9.5.
+- The Dynamic Island survives a soft restart (KernelSU and others).
+- The Wi-Fi list shows "Sign in to the network" for public Wi-Fi and opens the sign-in page.
+- The shade's media player keeps its frosted glass with "Media cover colours" on.
+- One UI's own banners are kept off the island cards on One UI 9.5.
+- From 4.0.2–4.0.4: island settings, landscape touch, charging option, foldable pull split, security fixes, volume blur, reliable island start, Now Bar glass.
+
+[Read the 4.0.5 release notes](https://github.com/AurelioMo/veilo/releases/tag/v4.0.5)
+
 ## New in 4.0.4 · Violeta
 
 Everything fixed since 4.0.1, plus:
@@ -266,6 +280,7 @@ or serial numbers.
 ## Thanks
 
 - **jfo5** (Discord) — bug hunting and testing. Many of the fixes in Veilo came from their reports.
+- **jiggymcballs** (Telegram) — tester on One UI 9.5 (Galaxy S26 Ultra). The 4.0.5 fixes came from their reports and test builds.
 - **[sampple-korea](https://github.com/sampple-korea)** — [Dynamic Island](https://github.com/sampple-korea/dynamicisland) (MIT License, © 2026 sampple-korea), included in Veilo.
 
 <br>
