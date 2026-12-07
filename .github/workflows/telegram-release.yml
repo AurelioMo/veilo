@@ -53,9 +53,18 @@ jobs:
         run: |
           gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --pattern '*.apk' --dir apk
           for apk in apk/*.apk; do
-            curl -sS --fail-with-body "https://api.telegram.org/bot${TOKEN}/sendDocument" \
-              --form-string "chat_id=${CHAT}" \
-              ${THREAD:+--form-string "message_thread_id=${THREAD}"} \
-              --form-string "caption=$(basename "$apk")" \
-              -F "document=@${apk}" > /dev/null
+            name=$(basename "$apk")
+            if [ "$(stat -c %s "$apk")" -le 52428800 ]; then
+              curl -sS --fail-with-body "https://api.telegram.org/bot${TOKEN}/sendDocument" \
+                --form-string "chat_id=${CHAT}" \
+                ${THREAD:+--form-string "message_thread_id=${THREAD}"} \
+                --form-string "caption=${name}" \
+                -F "document=@${apk}" > /dev/null
+            else
+              # bots may upload at most 50 MB: post the download link instead
+              curl -sS --fail-with-body "https://api.telegram.org/bot${TOKEN}/sendMessage" \
+                --form-string "chat_id=${CHAT}" \
+                ${THREAD:+--form-string "message_thread_id=${THREAD}"} \
+                --form-string "text=Download ${name}: https://github.com/${GITHUB_REPOSITORY}/releases/download/${TAG}/${name}" > /dev/null
+            fi
           done
