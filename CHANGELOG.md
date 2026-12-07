@@ -2,6 +2,31 @@
 
 All notable changes to Veilo are documented here. Release tags follow the version names.
 
+## 4.0.2 · Violeta — 2026-12-07
+
+### Added
+
+- Now Bar cards use the same glass as the notification cards, with a dark wash that keeps their white text readable.
+- Full report: a volume panel section with the volume options and the active blur path; the dynamic island section is always present and states why the island started or stayed off.
+
+### Fixed
+
+- The volume panel no longer turns transparent when Samsung's real-time blur refuses an update. Android's cross-window blur is used when Samsung's is missing, and the dense translucent glass only when neither can show (#34, #31).
+- Dynamic Island starts after a System UI restart even when the app could not reach the LSPosed service: System UI keeps its own copy of the switch the app announces (#33).
+- Samsung's brief pop-up no longer appears next to the island card for the same message; Veilo waits up to 650 ms for the island before answering Samsung's pop-up check.
+- The island can take notifications shown in Samsung's brief pop-up style.
+
+### Compatibility
+
+- Tested on Galaxy S23 (SM-S911B), One UI 9 / Android 17. One UI 9.5 island start-up confirmation from testers is welcome.
+
+### Notes
+
+- Every module switch, slider, preset and stored default is preserved.
+- Signed with Veilo's current key (`CN=Veilo`); the signing lineage keeps updates working from earlier installations.
+- APK: `Veilo-4.0.2.apk` (build 413)
+- SHA-256: `085c618707afd94ce8818ba22aabeccf08259032bebf06e7c6df154cfca8f86d`
+
 ## 4.0.1 · Violeta — 2026-12-06
 
 ### Fixed

@@ -22,6 +22,18 @@ spring motion — from the control centre and notifications to the volume panel,
 widgets and folders. It runs as an LSPosed module — nothing on the system partition is
 changed, and turning the module off brings stock One UI straight back.
 
+## New in 4.0.2 · Violeta
+
+A patch for the volume panel blur, the Dynamic Island start-up and brief pop-ups:
+
+- The volume panel no longer turns transparent when Samsung's blur is refused; Android's own blur and the dense glass take over (#34, #31).
+- Dynamic Island starts after a System UI restart even when the app could not reach LSPosed's preferences (#33).
+- Samsung's brief pop-up no longer shows next to the island card for the same message.
+- Now Bar cards use the same glass as the notification cards.
+- The full report now covers the volume panel blur and why the island started or stayed off.
+
+[Read the 4.0.2 release notes](https://github.com/AurelioMo/veilo/releases/tag/v4.0.2)
+
 ## New in 4.0.1 · Violeta
 
 A patch for One UI 9.5 and the home screen:
