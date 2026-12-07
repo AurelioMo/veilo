@@ -25,7 +25,14 @@ changed, and turning the module off brings stock One UI straight back.
 
 ## New in 4.0.3 · Violeta
 
-- Join the Veilo community on Telegram: news, test builds and bug reports at [t.me/aureliodeveloper](https://t.me/aureliodeveloper). The link is also in the app, next to Buy me a coffee.
+Everything fixed since 4.0.1, plus a Telegram community:
+
+- The volume panel no longer turns transparent when Samsung's blur is refused; Android's own blur and dense glass take over (#34, #31).
+- Dynamic Island starts after a System UI restart even when the app could not reach LSPosed's preferences (#33).
+- Samsung's brief pop-up no longer shows next to the island card for the same message, and the island can take brief pop-ups.
+- Now Bar cards use the same glass as the notification cards.
+- The full report covers the volume panel blur and why the island started or stayed off.
+- Join the community on Telegram: [t.me/aureliodeveloper](https://t.me/aureliodeveloper), also linked in the app next to Buy me a coffee.
 
 [Read the 4.0.3 release notes](https://github.com/AurelioMo/veilo/releases/tag/v4.0.3)
 

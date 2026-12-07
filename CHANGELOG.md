@@ -12,9 +12,13 @@ All notable changes to Veilo are documented here. Release tags follow the versio
 
 - The app shows the "Violeta" release name for every 4.0.x build, not only 4.0.0.
 
+### Verified
+
+- On Galaxy S23 (One UI 9 / Android 17): volume panel real-time blur, island on/off across System UI restarts, a real message held back from Samsung's brief pop-up for the island, grouped-notification stacking (#28, #30) and the landscape control-centre touch area (#30).
+
 ### Notes
 
-- No module changes since 4.0.2; every switch, slider, preset and stored default is preserved.
+- Includes every 4.0.2 fix (volume panel blur, Dynamic Island start-up, duplicate brief pop-up, Now Bar glass); no module changes since 4.0.2; every switch, slider, preset and stored default is preserved.
 - Signed with Veilo's current key (`CN=Veilo`); the signing lineage keeps updates working from earlier installations.
 - APK: `Veilo-4.0.3.apk` (build 414)
 - SHA-256: `2965af45a169133abf5179b5577a60f29dc68a7044bee4575dae9f8f8d8dbf9a`
