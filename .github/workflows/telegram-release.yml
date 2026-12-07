@@ -32,9 +32,12 @@ jobs:
         env:
           TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           CHAT: ${{ secrets.TELEGRAM_CHAT_ID }}
+          # topic of a forum group (Settings → Variables); empty posts to the group's general topic
+          THREAD: ${{ vars.TELEGRAM_THREAD_ID }}
         run: |
           curl -sS --fail-with-body "https://api.telegram.org/bot${TOKEN}/sendMessage" \
             --form-string "chat_id=${CHAT}" \
+            ${THREAD:+--form-string "message_thread_id=${THREAD}"} \
             --form-string "parse_mode=HTML" \
             --form-string "disable_web_page_preview=true" \
             --form-string "text=$(cat message.html)" > /dev/null
@@ -44,12 +47,15 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           CHAT: ${{ secrets.TELEGRAM_CHAT_ID }}
+          # topic of a forum group (Settings → Variables); empty posts to the group's general topic
+          THREAD: ${{ vars.TELEGRAM_THREAD_ID }}
           TAG: ${{ github.event.release.tag_name || inputs.tag }}
         run: |
           gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --pattern '*.apk' --dir apk
           for apk in apk/*.apk; do
             curl -sS --fail-with-body "https://api.telegram.org/bot${TOKEN}/sendDocument" \
               --form-string "chat_id=${CHAT}" \
+              ${THREAD:+--form-string "message_thread_id=${THREAD}"} \
               --form-string "caption=$(basename "$apk")" \
               -F "document=@${apk}" > /dev/null
           done
