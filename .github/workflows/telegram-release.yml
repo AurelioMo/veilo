@@ -1,0 +1,47 @@
+name: Post release to Telegram
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: read
+
+jobs:
+  telegram:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build the message from CHANGELOG.md
+        env:
+          TAG: ${{ github.event.release.tag_name }}
+          URL: ${{ github.event.release.html_url }}
+          TITLE: ${{ github.event.release.name }}
+        run: python3 .github/scripts/telegram_changelog.py "${TAG#v}" "$URL" "$TITLE" > message.html
+
+      - name: Post the changelog
+        env:
+          TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          CHAT: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          curl -sS --fail-with-body "https://api.telegram.org/bot${TOKEN}/sendMessage" \
+            --form-string "chat_id=${CHAT}" \
+            --form-string "parse_mode=HTML" \
+            --form-string "disable_web_page_preview=true" \
+            --form-string "text=$(cat message.html)" > /dev/null
+
+      - name: Post the APK
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          CHAT: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TAG: ${{ github.event.release.tag_name }}
+        run: |
+          gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --pattern '*.apk' --dir apk
+          for apk in apk/*.apk; do
+            curl -sS --fail-with-body "https://api.telegram.org/bot${TOKEN}/sendDocument" \
+              --form-string "chat_id=${CHAT}" \
+              --form-string "caption=$(basename "$apk")" \
+              -F "document=@${apk}" > /dev/null
+          done
