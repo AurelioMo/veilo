@@ -3,6 +3,12 @@ name: Post release to Telegram
 on:
   release:
     types: [published]
+  # post an earlier release by hand: Actions → Post release to Telegram → Run workflow
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag, e.g. v4.0.4
+        required: true
 
 permissions:
   contents: read
@@ -15,10 +21,12 @@ jobs:
 
       - name: Build the message from CHANGELOG.md
         env:
-          TAG: ${{ github.event.release.tag_name }}
-          URL: ${{ github.event.release.html_url }}
-          TITLE: ${{ github.event.release.name }}
-        run: python3 .github/scripts/telegram_changelog.py "${TAG#v}" "$URL" "$TITLE" > message.html
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.event.release.tag_name || inputs.tag }}
+        run: |
+          URL=$(gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json url -q .url)
+          TITLE=$(gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json name -q .name)
+          python3 .github/scripts/telegram_changelog.py "${TAG#v}" "$URL" "$TITLE" > message.html
 
       - name: Post the changelog
         env:
@@ -36,7 +44,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           CHAT: ${{ secrets.TELEGRAM_CHAT_ID }}
-          TAG: ${{ github.event.release.tag_name }}
+          TAG: ${{ github.event.release.tag_name || inputs.tag }}
         run: |
           gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --pattern '*.apk' --dir apk
           for apk in apk/*.apk; do
