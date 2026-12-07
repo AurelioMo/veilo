@@ -2,6 +2,23 @@
 
 All notable changes to Veilo are documented here. Release tags follow the version names.
 
+## 4.0.6 · Violeta — 2026-12-07
+
+### Fixed
+
+- One UI banners and Samsung's brief Edge Lighting pop-up no longer show next to island cards: the System UI parts Veilo listens to run uncompiled (Android had inlined them, so the hooks never ran), the "no banner" mark of the "Brief" pop-up style is lifted only for notifications the island shows, and One UI 9.5's renamed Edge Lighting binder is recognised.
+- Privacy Display (One UI 9.5): only notification cards ask for protection, as One UI's "Notification pop-ups" condition does; opening the island on music or a call no longer turns it on. A protected card is drawn solid, without blur.
+
+### Thanks
+
+- **jiggymcballs** (Telegram) — testing on One UI 9.5 (Galaxy S26 Ultra).
+
+### Notes
+
+- Includes every 4.0.2–4.0.5 change; every switch, slider, preset and stored default is preserved.
+- APK: `Veilo-4.0.6.apk` (build 431)
+- SHA-256: `a28b68e99fc2cb586fddcbeae5c1bb1a7c49de76ef946686c56b902909a19aa0`
+
 ## 4.0.5 · Violeta — 2026-12-07
 
 ### Fixed
