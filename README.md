@@ -23,16 +23,17 @@ spring motion — from the control centre and notifications to the volume panel,
 widgets and folders. It runs as an LSPosed module — nothing on the system partition is
 changed, and turning the module off brings stock One UI straight back.
 
-## New in 4.0.6 · Violeta
+## New in 4.0.7 · Violeta
 
 Everything fixed since 4.0.1, plus:
 
-- One UI's banners and Samsung's brief pop-up no longer show next to the Dynamic Island cards (One UI 9 and 9.5).
-- Privacy Display on One UI 9.5: the island's notification card is protected like One UI's own banner, and opening the island no longer turns Privacy Display on.
-- From 4.0.5: status icons kept clear of the notification page, no shade errors on One UI 9.5, island after a soft restart, Wi-Fi sign-in, frosted media player.
-- From 4.0.2–4.0.4: island settings, landscape touch, charging option, foldable pull split, security fixes, volume blur, reliable island start, Now Bar glass.
+- The control centre lays out correctly in Arabic and other right-to-left languages, including landscape.
+- Picking the data SIM updates the list right away.
+- The in-app update dialog scrolls, so its buttons stay on screen (#36).
+- From 4.0.6: One UI banners and the brief pop-up kept off the island cards, Privacy Display support on One UI 9.5.
+- From 4.0.2–4.0.5: status icons, shade errors, island after a soft restart, Wi-Fi sign-in, frosted media player, island settings, landscape touch, charging option, foldable pull split, security fixes, volume blur, Now Bar glass.
 
-[Read the 4.0.6 release notes](https://github.com/AurelioMo/veilo/releases/tag/v4.0.6)
+[Read the 4.0.7 release notes](docs/release-notes/4.0.7.md)
 
 ## New in 4.0.4 · Violeta
 
@@ -278,6 +279,7 @@ or serial numbers.
 
 - **jfo5** (Discord) — bug hunting and testing. Many of the fixes in Veilo came from their reports.
 - **jiggymcballs** (Telegram) — tester on One UI 9.5 (Galaxy S26 Ultra). The 4.0.5 and 4.0.6 fixes came from their reports and test builds.
+- **sforsbergg** — reported the update dialog that hid its buttons behind long notes (#36).
 - **[sampple-korea](https://github.com/sampple-korea)** — [Dynamic Island](https://github.com/sampple-korea/dynamicisland) (MIT License, © 2026 sampple-korea), included in Veilo.
 
 <br>

@@ -2,6 +2,25 @@
 
 All notable changes to Veilo are documented here. Release tags follow the version names.
 
+## 4.0.7 · Violeta — 2026-12-08
+
+### Fixed
+
+- Control centre in Arabic and other right-to-left languages: in landscape the two panes shrank toward the screen edges and cut off tiles; they now shrink toward the middle. Latin names such as "Wi-Fi" line up with the locale, and icon–text spacing sits on the correct side on the connection buttons and in the Wi-Fi, Bluetooth and SIM lists.
+- The mobile data list shows the new data SIM right after you pick it, instead of only after reopening.
+- The in-app update dialog scrolls its release notes, so "Update" stays on screen (#36). Release pages now carry a short summary; full notes are in `docs/release-notes/`.
+
+### Thanks
+
+- The Telegram tester who reported and checked the Arabic control centre and the data SIM list.
+- **sforsbergg** — reported the update dialog (#36).
+
+### Notes
+
+- Includes every 4.0.2–4.0.6 change; every switch, slider, preset and stored default is preserved.
+- APK: `Veilo-4.0.7.apk` (build 434)
+- SHA-256: `d514e4477c4c9c917c4dc7a73a52bf2baa71bdd91b85281d2eecc0ca47fe299e`
+
 ## 4.0.6 · Violeta — 2026-12-07
 
 ### Fixed
