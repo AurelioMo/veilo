@@ -2,6 +2,23 @@
 
 All notable changes to Veilo are documented here. Release tags follow the version names.
 
+## 4.0.8 · Violeta — 2026-12-10
+
+### Fixed
+
+- Charging popup shows the real wattage on Samsung phones (#37): Android documents `BATTERY_PROPERTY_CURRENT_NOW` in µA, but Samsung returns it in mA. Veilo divided the reading by 1000 again, turning a 1475 mA charge into 1.475 mA and rounding the power to `0W`. A mA reading is now recognised (a charging phone below 10 mA is not plausible) and used as-is, so the live line reads about `1475 mA` and `6W` at 4.19 V.
+- Phones that report no current while charging keep using the charge-counter estimate.
+
+### Thanks
+
+- **qann1st** — reported the Samsung charging current unit and provided the measurements (#37).
+
+### Notes
+
+- Includes every 4.0.7 change; every switch, slider, preset and stored default is preserved.
+- APK: `Veilo-4.0.8.apk` (build 435)
+- SHA-256: `ded0cf5c4474704b17005363d0ab5818fe6f2e7a232cdea9c60e6249b876a093`
+
 ## 4.0.7 · Violeta — 2026-12-08
 
 ### Fixed
