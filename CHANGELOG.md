@@ -2,6 +2,27 @@
 
 All notable changes to Veilo are documented here. Release tags follow the version names.
 
+## 4.0.9 · Violeta — 2026-12-12
+
+### Added
+
+- Full Arabic: the app, the island settings and the island cards, with right-to-left layout on every page.
+- Island: hide the notification text, so the pop-up shows only the app name and dots.
+- Island: pop-up size, from 20% smaller to 30% larger.
+
+### Fixed
+
+- Notification cards and the control centre used different glass tints; both now use the same wash.
+- The lock screen showed an empty control centre page instead of Samsung's quick settings.
+- In Arabic the time sat on top of the app name in notification cards; it now sits on the right.
+- Turning the widget and folder glass off left the glass in place until the launcher restarted.
+
+### Notes
+
+- Includes every 4.0.8 change; every switch, slider, preset and stored default is preserved.
+- APK: `Veilo-4.0.9.apk` (build 437)
+- SHA-256: `05b50015aa31daaf55cbbad826fbe2e0efe762185cce0a6e86d077b44ff1ad5d`
+
 ## 4.0.8 · Violeta — 2026-12-10
 
 ### Fixed

@@ -23,6 +23,19 @@ spring motion — from the control centre and notifications to the volume panel,
 widgets and folders. It runs as an LSPosed module — nothing on the system partition is
 changed, and turning the module off brings stock One UI straight back.
 
+## New in 4.0.9 · Violeta
+
+Everything fixed since 4.0.1, plus:
+
+- Arabic covers the whole app, the island settings and the island cards, with right-to-left layout.
+- Notification cards and the control centre share one glass tint.
+- The lock screen keeps Samsung's quick settings instead of an empty page.
+- The island time no longer overlaps the app name in Arabic.
+- New island options: hide the notification text, and set the pop-up size.
+- Turning the widget glass off restores the original widget backgrounds.
+
+[Read the 4.0.9 release notes](docs/release-notes/4.0.9.md)
+
 ## New in 4.0.8 · Violeta
 
 Everything fixed since 4.0.1, plus:
