@@ -2,6 +2,12 @@
 
 All notable changes to Veilo are documented here. Release tags follow the version names.
 
+## 4.0.11 · Violeta — 2026-12-13
+
+- Plain now supports live blur on compatible devices. Enable **Live background blur** for volume or **Luminous cards** for expanded Dynamic Island cards.
+- The Control Centre skips layout work for the hidden editor during opening and closing gestures.
+- Added missing Arabic text for notification privacy, glow motion and Living Clock widget setup.
+
 ## 4.0.10 · Violeta — 2026-12-13
 
 ### Added

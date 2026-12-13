@@ -23,6 +23,14 @@ spring motion — from the control centre and notifications to the volume panel,
 widgets and folders. It runs as an LSPosed module — nothing on the system partition is
 changed, and turning the module off brings stock One UI straight back.
 
+## New in 4.0.11 · Violeta
+
+- Plain now supports live blur on compatible devices. Enable **Live background blur** for volume or **Luminous cards** for expanded Dynamic Island cards.
+- The Control Centre skips layout work for the hidden editor during opening and closing gestures.
+- Added missing Arabic text for notification privacy, glow motion and Living Clock widget setup.
+
+[Read the 4.0.11 release notes](docs/release-notes/4.0.11.md)
+
 ## New in 4.0.10 · Violeta
 
 - Experimental Living Clock for Samsung One UI Home. Enable it in System and add Veilo Clock to the page you unlock to. Supported digital clocks carry their font, colour, date and weather into the widget.
