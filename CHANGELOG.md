@@ -2,6 +2,18 @@
 
 All notable changes to Veilo are documented here. Release tags follow the version names.
 
+## 4.0.10 · Violeta — 2026-12-13
+
+### Added
+
+- Experimental Living Clock for Samsung One UI Home. Enable it in System and add Veilo Clock to the page you unlock to. Supported digital clocks carry their font, colour, date and weather into the widget.
+
+### Fixed
+
+- Liquid and Frosted controls now fade as a group. Reversing a pull stops the opening animation, and repeated pulls blend between backdrop captures.
+- Notifications and events now explains Hide notification content. When enabled, island cards show the app name and dots instead of the sender and message.
+- Completed Turkish translations for the island settings, including incoming calls and screen recording.
+
 ## 4.0.9 · Violeta — 2026-12-12
 
 ### Added

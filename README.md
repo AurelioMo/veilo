@@ -23,6 +23,15 @@ spring motion — from the control centre and notifications to the volume panel,
 widgets and folders. It runs as an LSPosed module — nothing on the system partition is
 changed, and turning the module off brings stock One UI straight back.
 
+## New in 4.0.10 · Violeta
+
+- Experimental Living Clock for Samsung One UI Home. Enable it in System and add Veilo Clock to the page you unlock to. Supported digital clocks carry their font, colour, date and weather into the widget.
+- Liquid and Frosted controls now fade as a group. Reversing a pull stops the opening animation, and repeated pulls blend between backdrop captures.
+- Notifications and events now explains Hide notification content. When enabled, island cards show the app name and dots instead of the sender and message.
+- Completed Turkish translations for the island settings, including incoming calls and screen recording.
+
+[Read the 4.0.10 release notes](docs/release-notes/4.0.10.md)
+
 ## New in 4.0.9 · Violeta
 
 Everything fixed since 4.0.1, plus:
